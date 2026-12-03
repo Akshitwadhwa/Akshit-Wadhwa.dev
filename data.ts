@@ -7,6 +7,13 @@ import signToSpeechProjectImage from './Assests/Projects/SignToSpeech.png';
 import spendWiseProjectImage from './Assests/Projects/SpendWise.png';
 import retroGrooveProjectImage from './Assests/Projects/RetroGroove.png';
 import budgetGurugramProjectImage from './Assests/Projects/gurugram-commons-onboarding.png';
+import pitwolfProjectImage from './Assests/Projects/pitwolf-cover.webp';
+import notePilotProjectImage from './Assests/Projects/note-pilot-cover.webp';
+import caregraphProjectImage from './Assests/Projects/caregraph-cover.webp';
+import trendScoutProjectImage from './Assests/Projects/trend-scout-cover.webp';
+import sidequestProjectImage from './Assests/Projects/sidequest-cover.webp';
+import cyberreconProjectImage from './Assests/Projects/cyberrecon-cover.webp';
+import codebaseXrayProjectImage from './Assests/Projects/codebase-xray-cover.webp';
 
 export const experiences: Experience[] = [
   {
@@ -47,7 +54,7 @@ export const projects: Project[] = [
     tags: ["HTML", "CSS", "JavaScript", "Supabase", "PostgreSQL", "Edge Functions", "Vercel", "Luma"],
     github: "https://github.com/Akshitwadhwa/Meetup-Project",
     link: "https://sidequest-meetup.vercel.app",
-    imageUrl: "https://opengraph.githubassets.com/1/Akshitwadhwa/Meetup-Project",
+    imageUrl: sidequestProjectImage,
     category: "Community / Full Stack",
     status: "Live"
   },
@@ -58,7 +65,7 @@ export const projects: Project[] = [
     why: "Security teams need faster triage, but automated findings must remain auditable and should not take destructive actions on live systems.",
     tags: ["Python", "SQLite", "CrewAI", "Google ADK", "FastAPI", "LiteLLM", "Agentic AI"],
     github: "https://github.com/Akshitwadhwa/CyberRecon",
-    imageUrl: "https://opengraph.githubassets.com/1/Akshitwadhwa/CyberRecon",
+    imageUrl: cyberreconProjectImage,
     category: "Cybersecurity / AI",
     status: "Development"
   },
@@ -69,7 +76,7 @@ export const projects: Project[] = [
     why: "Understanding legacy or unfamiliar repositories is expensive; the project combines static analysis, retrieval, and test evidence to make code review more reliable.",
     tags: ["Python", "FastAPI", "Tree-sitter", "NetworkX", "GitHub API", "RAG", "pytest"],
     github: "https://github.com/Akshitwadhwa/AI-Codebase-X-Ray",
-    imageUrl: "https://opengraph.githubassets.com/1/Akshitwadhwa/AI-Codebase-X-Ray",
+    imageUrl: codebaseXrayProjectImage,
     category: "Developer Tools / AI",
     status: "Live"
   },
@@ -88,7 +95,7 @@ export const projects: Project[] = [
     description: "F1 race-strategy engine that learns overtakes from historical data, models 2026 energy deployment, and replays completed races to recommend ATTACK, SAVE, DELAY, or BOX with explainable reasons.",
     tags: ["JavaScript", "Python", "Telemetry", "ML"],
     github: "https://github.com/Akshitwadhwa/PitWolf",
-    imageUrl: "",
+    imageUrl: pitwolfProjectImage,
     category: "F1 Strategy / ML",
     status: "Development"
   },
@@ -97,7 +104,7 @@ export const projects: Project[] = [
     description: "Full-stack academic workspace for timetables, notes, Google Classroom sync, PDF analysis, RAG over course handouts, AI study packs, and quizzes — React + Express + PostgreSQL.",
     tags: ["React", "TypeScript", "Node.js", "PostgreSQL", "OpenAI", "Supabase"],
     github: "https://github.com/Akshitwadhwa/Note-Pilot-Ai",
-    imageUrl: "",
+    imageUrl: notePilotProjectImage,
     category: "EdTech / Full Stack",
     status: "Live"
   },
@@ -106,7 +113,7 @@ export const projects: Project[] = [
     description: "Multimodal clinical decision support that grounds answers in local medical PDFs — text RAG, Gemini Vision lab-report understanding, FAISS retrieval, and a FastAPI + React UI.",
     tags: ["Python", "LangChain", "Gemini", "FAISS", "FastAPI", "React"],
     github: "https://github.com/Akshitwadhwa/Caregraph-Ai",
-    imageUrl: "",
+    imageUrl: caregraphProjectImage,
     category: "AI & Healthcare",
     status: "Live"
   },
@@ -115,7 +122,7 @@ export const projects: Project[] = [
     description: "Free-first, human-in-the-loop X content workflow: discovers verified tech stories via GitHub Actions, builds a trend inbox, and drafts posts with Hermes/Telegram for manual review — never auto-posts.",
     tags: ["Python", "GitHub Actions", "Ollama", "Telegram"],
     github: "https://github.com/Akshitwadhwa/Trend-Scout",
-    imageUrl: "",
+    imageUrl: trendScoutProjectImage,
     category: "Automation / AI",
     status: "Live"
   },
