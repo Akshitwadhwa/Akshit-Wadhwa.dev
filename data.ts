@@ -1,5 +1,4 @@
 import { Experience, Project, NavItem, Certificate } from './types';
-import enercoreLogo from './Assests/Logo/images-2.png';
 import hacktoberfestLogo from './Assests/Logo/Hacktoberfest.png';
 import certificateOneLogo from './Assests/Logo/Certificate-1.png';
 import maitriProjectImage from './Assests/Projects/Maitri-Astro Pen Pal.png';
@@ -17,6 +16,18 @@ import codebaseXrayProjectImage from './Assests/Projects/codebase-xray-cover.web
 
 export const experiences: Experience[] = [
   {
+    role: "Backend Developer Intern",
+    company: "Bluepine Technologies",
+    period: "June 2025 - Dec 2025",
+    location: "Gurugram, India",
+    current: false,
+    description: [
+      "Engineered and deployed multiple high-performance agents, enhancing product capabilities and user experience.",
+      "Testing agent functionality, authentication, automation, and system stability.",
+      "Streamlined development workflows by optimizing internal tools."
+    ]
+  },
+  {
     role: "Full stack Developer",
     company: "Enercore Pvt Limited",
     period: "May 2025- July 2025",
@@ -27,21 +38,7 @@ export const experiences: Experience[] = [
       "Led a comprehensive codebase refactoring initiative that improved maintainability, scalability, and development velocity across the entire platform.",
       "Integrated and optimized backend API connections, implementing efficient data fetching strategies and error handling mechanisms.",
       "Enhanced user experience and interface design through implementation of consistent design systems."
-    ],
-    logo: enercoreLogo
-  },
-  {
-    role: "Backend Developer Intern",
-    company: "Blupine Technologies",
-    period: "June 2025 - Dec 2025",
-    location: "Hybrid , India",
-    current: false,
-    description: [
-      "Engineered and deployed multiple high-performance agents, enhancing product capabilities and user experience.",
-      "Testing agent functionality, authentication, automation, and system stability.",
-      "Streamlined development workflows by optimizing internal tools."
-    ],
-    logo: enercoreLogo
+    ]
   }
 ];
 
